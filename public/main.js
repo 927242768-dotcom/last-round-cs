@@ -350,7 +350,9 @@ async function fetchWorks() {
   if (worksRequest) return worksRequest
   worksRequest = (async () => {
     try {
-      const response = await fetch('/api/works', { cache: 'no-store' })
+      const version = new URL(import.meta.url).searchParams.get('v')
+      const endpoint = '/api/works' + (version ? '?v=' + encodeURIComponent(version) : '')
+      const response = await fetch(endpoint, { cache: 'no-store' })
       if (!response.ok) throw new Error('回放读取失败')
       const payload = await response.json()
       if (!Array.isArray(payload.works)) throw new Error('回放格式错误')

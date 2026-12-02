@@ -2,6 +2,7 @@ import { mountPortrait } from '/portrait.js'
 import { mountGallery } from '/gallery.js'
 import { mountArena } from '/arena.js'
 import { mountLoadout } from '/loadout.js'
+import { mountBasketball } from '/basketball.js'
 
 const hero = document.querySelector('.hero')
 const storyScreen = document.querySelector('.story-screen')
@@ -181,6 +182,7 @@ const jumpList = document.querySelector('#jump-list')
 const gallery = mountGallery(document.querySelector('#gallery-root'), { openReplay })
 const arena = mountArena(document.querySelector('#arena-root'), { openReplay })
 const loadout = mountLoadout(document.querySelector('#loadout-root'), { openReplay })
+const basketball = mountBasketball(document.querySelector('#basketball'), { openReplay })
 
 let works = []
 let shownMarks = []
@@ -359,6 +361,7 @@ async function fetchWorks() {
       gallery.setWorks(works)
       arena.setWorks(works)
       loadout.setWorks(works)
+      basketball.setWorks(works)
       refreshMarks()
       document.querySelector('nav a[href="#arena"]').hidden = document.querySelector('#arena').hidden
       const aboutRoute = document.querySelector('.about-copy a[href="#arena"]')

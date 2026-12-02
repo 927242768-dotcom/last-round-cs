@@ -24,6 +24,10 @@
 
 获取日期：2026-12-02。官方截图的权利属于 Valve，未将其标注为本站原创或开源素材。
 
+## 篮球收藏
+
+《库里的一段发言》来自作者提供的视频，作为个人喜爱的球星片段收藏展示。原文件约 18 秒，保留原音轨，转为 H.264 / AAC 以适配常见浏览器；封面取自同一视频。画面及相关标识的权利归原权利人所有，未标注为作者原创影像。
+
 Counter-Strike / CS2 及相关游戏名称、商标、角色与画面的权利属于相应权利人。本站为个人作品展示，与 Valve 没有官方关联。
 
 ## 字体
@@ -32,8 +36,12 @@ Counter-Strike / CS2 及相关游戏名称、商标、角色与画面的权利�
 | --- | --- | --- |
 | Barlow Condensed | `barlow-condensed-800.woff2` | [SIL Open Font License 1.1](../public/fonts/barlow-condensed-OFL.txt) |
 | IBM Plex Mono | `ibm-plex-mono-500.woff2` | [SIL Open Font License 1.1](../public/fonts/ibm-plex-mono-OFL.txt) |
+| Noto Sans SC | `noto-sans-sc-400.woff2`、`noto-sans-sc-800.woff2` | [SIL Open Font License 1.1](../public/fonts/noto-sans-sc-OFL.txt) |
+| Noto Serif SC | `noto-serif-sc-700.woff2` | [SIL Open Font License 1.1](../public/fonts/noto-serif-sc-OFL.txt) |
 
 字体的原始版权及许可证文本随项目保留。第三方文件的独立许可不改变项目其他内容的使用条件。
+
+Noto 字体来自 Google Fonts，按站点当前中文字符生成子集并随站点托管。正文与标题使用无衬线字体，篮球及江边章节使用衬线标题，英文姓名和地图名使用 Barlow Condensed，时间使用 IBM Plex Mono。新文案中未包含的字符会使用系统中文字体回退。
 
 ## 仓库展示素材
 

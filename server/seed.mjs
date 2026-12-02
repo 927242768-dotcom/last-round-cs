@@ -29,4 +29,14 @@ export const initialWorks = [
         order: 2,
         published: true,
     },
+    {
+        id: "fa04f7ad-fd13-4a29-b5a8-07666aa204aa",
+        title: "库里的一段发言",
+        description: "也喜欢篮球，最喜欢的球星是库里。这段发言，留在这里。",
+        category: "篮球收藏",
+        poster: "/media/curry-speech.webp",
+        video: "/media/curry-speech.mp4",
+        order: 3,
+        published: true,
+    },
 ];

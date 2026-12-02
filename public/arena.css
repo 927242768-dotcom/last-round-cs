@@ -13,9 +13,9 @@
 .arena-heading .arena-title {
   color: #f7e8cd;
   font-size: clamp(44px, 5.7vw, 94px);
-  font-weight: 850;
-  line-height: 1.06;
-  letter-spacing: -.075em;
+  font-weight: 800;
+  line-height: 1.23;
+  letter-spacing: .018em;
 }
 .arena-title > span { color: #f3b35c; }
 .arena-lede { max-width: 20ch; margin: 0 0 5px; font-size: 15px; color: #d7c7a9; line-height: 1.8; }
@@ -88,7 +88,7 @@
 .arena-detail { display: flex; flex-direction: column; min-width: 0; padding-top: 3px; border-top: 1px solid #aa8e654d; }
 .arena-premise { margin: 17px 0 clamp(25px, 3.6vw, 55px); color: #d4c3a4; font-size: clamp(14px, 1.18vw, 17px); line-height: 1.85; }
 .arena-moment { padding-bottom: 24px; }
-.arena-detail .arena-moment-title { margin: 0; max-width: 12ch; color: #f7e8cd; font-size: clamp(24px, 2.5vw, 40px); line-height: 1.26; font-weight: 800; letter-spacing: -.045em; }
+.arena-detail .arena-moment-title { margin: 0; max-width: 12ch; color: #f7e8cd; font-size: clamp(24px, 2.5vw, 40px); line-height: 1.35; font-weight: 800; letter-spacing: .012em; }
 .arena-description { margin: 17px 0 0; color: #e5d4b7; font-size: 14px; line-height: 1.9; }
 .arena-ending { margin: auto 0 0; padding-top: 18px; border-top: 1px solid #aa8e654d; color: #bca783; font-size: 13px; line-height: 1.85; }
 .arena-stops { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 20px; }

@@ -25,9 +25,9 @@
   margin: 0;
   color: #f7e8cd;
   font-size: clamp(45px, 5.5vw, 92px);
-  font-weight: 850;
-  line-height: 1.05;
-  letter-spacing: -.075em;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: .015em;
 }
 
 .equipment-heading h2 span { color: #f3b35c; }
@@ -188,7 +188,7 @@
   margin: 0;
   color: #f7e8cd;
   font: 800 clamp(32px, 3.2vw, 52px) / 1.12 var(--sans, system-ui, sans-serif);
-  letter-spacing: -.055em;
+  letter-spacing: .012em;
 }
 
 .equipment[data-equipment="rifle"] .equipment-panel h3 {

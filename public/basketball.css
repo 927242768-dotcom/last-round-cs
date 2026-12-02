@@ -1,0 +1,51 @@
+.basketball-section {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: clamp(74px, 9vw, 145px) var(--gutter);
+  background: radial-gradient(ellipse at 100% 35%, #24486570, transparent 64%), #102230;
+  color: #f5ead6;
+}
+.basketball-inner { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.5fr); align-items: center; gap: clamp(34px, 6vw, 100px); max-width: 1490px; margin-inline: auto; }
+.basketball-intro { min-width: 0; }
+.basketball-kicker { margin: 0 0 22px; color: #9cbbcd; font-size: 16px; letter-spacing: .1em; }
+.basketball-intro h2 { margin: 0; font-family: var(--serif); font-size: clamp(42px, 4.9vw, 78px); font-weight: 700; line-height: 1.35; letter-spacing: .035em; white-space: nowrap; }
+.basketball-intro h2 span { color: #eac16b; }
+.basketball-copy { margin: 26px 0 0; max-width: 25em; color: #d4dfdf; font-size: 17px; line-height: 1.95; }
+.basketball-name { margin-top: 43px; padding-top: 24px; border-top: 1px solid #8aa8b646; font-family: var(--condensed); font-weight: 800; line-height: 1.02; }
+.basketball-name > span { display: block; color: #afc0c8; font-size: clamp(30px, 3vw, 45px); letter-spacing: .09em; }
+.basketball-name > strong { display: block; margin-top: 4px; color: #eac16b; font-size: clamp(78px, 8.3vw, 130px); letter-spacing: .015em; }
+.basketball-feature { min-width: 0; margin: 0; }
+.basketball-film { display: block; position: relative; width: 100%; overflow: hidden; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #b4c5c768; border-radius: 3px; background: #07141d; box-shadow: 0 25px 65px #03111b50; text-align: left; }
+.basketball-film > img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.basketball-film::after { content: ""; position: absolute; inset: 35% 0 0; pointer-events: none; background: linear-gradient(transparent, #061522b8); }
+.basketball-film:hover > img { transform: scale(1.02); }
+.basketball-play { position: absolute; z-index: 1; left: 24px; bottom: 24px; display: flex; align-items: center; gap: 13px; color: #fff3d8; font-size: 16px; }
+.basketball-play-icon { display: grid; width: 48px; height: 48px; place-items: center; border: 1px solid #fff0c8a0; border-radius: 50%; background: #152b3b94; transition: background .2s; }
+.basketball-play-icon::before { content: ""; display: block; margin-left: 3px; border-left: 11px solid #fff0d4; border-block: 7px solid transparent; }
+.basketball-film:hover .basketball-play-icon { background: #b08439aa; }
+.basketball-feature figcaption { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 19px; color: #c1d1d6; font-size: 14px; }
+.basketball-feature figcaption > span { font-family: var(--serif); color: #ede4d2; font-size: 17px; letter-spacing: .04em; }
+.basketball-feature time { font-family: var(--mono); font-size: 14px; color: #eac16b; }
+.basketball-about-link { display: inline-flex; margin-top: 14px; padding: 4px 0; border-bottom: 1px solid #e6cba580; color: var(--paper); font-size: 14px; }
+.basketball-about-link:hover { color: var(--gold); }
+@media (max-width: 900px) {
+  .basketball-inner { grid-template-columns: 1fr; gap: 34px; }
+  .basketball-name { display: flex; align-items: baseline; gap: 15px; margin-top: 27px; padding-top: 20px; }
+  .basketball-name > span { font-size: clamp(26px, 4.5vw, 38px); }
+  .basketball-name > strong { margin: 0; font-size: clamp(62px, 9vw, 96px); }
+}
+@media (max-width: 700px) {
+  .basketball-section { padding-block: 70px; }
+  .basketball-kicker { margin-bottom: 16px; font-size: 14px; }
+  .basketball-intro h2 { font-size: clamp(40px, 10.3vw, 60px); }
+  .basketball-copy { margin-top: 19px; font-size: 16px; }
+  .basketball-name { margin-top: 24px; }
+  .basketball-name > span { font-size: 28px; }
+  .basketball-name > strong { font-size: 70px; }
+  .basketball-play { left: 16px; bottom: 16px; gap: 10px; font-size: 14px; }
+  .basketball-play-icon { width: 42px; height: 42px; }
+  .basketball-feature figcaption { align-items: start; margin-top: 15px; }
+  .basketball-feature figcaption > span { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .basketball-film > img { transition: none; } }

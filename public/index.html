@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#26271f">
-  <meta name="description" content="残局之后，一个 CS 玩家的实战回放和战局复盘。">
+  <meta name="description" content="残局之后，一个 CS 与篮球爱好者的实战回放、球星片段和日常。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="残局之后 · LAST ROUND">
   <meta property="og:description" content="从 Dust II 的 A 小道开始。">
@@ -18,6 +18,9 @@
   <link rel="stylesheet" href="/loadout.css">
   <link rel="stylesheet" href="/chapters.css">
   <link rel="stylesheet" href="/map-collection.css">
+  <link rel="stylesheet" href="/basketball.css">
+  <link rel="stylesheet" href="/typography.css">
+  <link rel="preload" href="/fonts/noto-sans-sc-800.woff2" as="font" type="font/woff2" crossorigin>
   <script type="module" src="/main.js"></script>
   <script type="module" src="/map-collection.js"></script>
 </head>
@@ -31,6 +34,7 @@
       <a href="#loadout">装备</a>
       <a href="#replays">回放</a>
       <a href="#maps">地图</a>
+      <a href="#basketball" hidden>篮球</a>
       <a href="#offscreen">日常</a>
     </nav>
     <div class="reading-progress" aria-hidden="true"></div>
@@ -70,8 +74,10 @@
             <h2 id="about-title">我就爱打<span> CS。</span></h2>
             <p>打完一局，最想倒回去看的，总是最后那几秒。</p>
             <p>这个地方，就用来存那些舍不得关掉的回放。弹匣见底、只剩一点血的时候，反而最想把这局打完。</p>
+            <p>CS 之外，也喜欢篮球。最喜欢的球星是库里。</p>
             <a class="line-link" href="#arena" hidden>沿着 A 小道走一遍 <span aria-hidden="true">↘</span></a>
             <a class="about-offscreen" href="#offscreen">也看看游戏之外 <span aria-hidden="true">↗</span></a>
+            <a class="basketball-about-link" href="#basketball" hidden>另一边，是篮球</a>
           </div>
         </section>
 
@@ -148,6 +154,24 @@
           </a>
         </div>
         <p class="map-collection-credit">地图画面来自 <a href="https://store.steampowered.com/app/730/CounterStrike_2/" target="_blank" rel="noopener noreferrer">Valve · Counter-Strike 2</a></p>
+      </div>
+    </section>
+
+    <section id="basketball" class="basketball-section scene" aria-labelledby="basketball-title" hidden>
+      <div class="basketball-inner">
+        <div class="basketball-intro">
+          <p class="basketball-kicker">另一边，是球场。</p>
+          <h2 id="basketball-title">也爱篮球<span>。</span></h2>
+          <p class="basketball-copy">最喜欢的球星，是库里。<br>除了实战回放，也想在这里留一段他的发言。</p>
+          <div class="basketball-name" aria-label="Stephen Curry"><span>STEPHEN</span><strong>CURRY</strong></div>
+        </div>
+        <figure class="basketball-feature">
+          <button type="button" class="basketball-film" aria-label="播放库里的一段发言" aria-haspopup="dialog" aria-controls="replay-dialog">
+            <img src="/media/curry-speech.webp" width="1280" height="720" alt="库里在发布会上的发言画面" loading="lazy" decoding="async">
+            <span class="basketball-play"><span class="basketball-play-icon" aria-hidden="true"></span><span>播放这段发言</span></span>
+          </button>
+          <figcaption><span>库里的一段发言</span><time datetime="PT18S">00:18</time></figcaption>
+        </figure>
       </div>
     </section>
 

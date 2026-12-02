@@ -1,5 +1,15 @@
 export const initialWorks = [
     {
+        id: "360acacd-6fea-4c96-9840-73d559c8bd4f",
+        title: "B 点接管",
+        description: "Tec-9 开局，捡起 AK 接着打。贴着 B 点的箱子，把这一回合收下。",
+        category: "CS2 实战",
+        poster: "/media/round-03.webp",
+        video: "/media/round-03.mp4",
+        order: 0,
+        published: true,
+    },
+    {
         id: "round-01",
         title: "烟后四血",
         description: "烟里进 A 点，剩 4 点血，用 AK 弹匣最后一发收下第四个击杀。",

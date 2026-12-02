@@ -17,7 +17,9 @@
   <link rel="stylesheet" href="/arena.css">
   <link rel="stylesheet" href="/loadout.css">
   <link rel="stylesheet" href="/chapters.css">
+  <link rel="stylesheet" href="/map-collection.css">
   <script type="module" src="/main.js"></script>
+  <script type="module" src="/map-collection.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">跳到正文</a>
@@ -28,6 +30,7 @@
       <a href="#arena" hidden>战局</a>
       <a href="#loadout">装备</a>
       <a href="#replays">回放</a>
+      <a href="#maps">地图</a>
       <a href="#offscreen">日常</a>
     </nav>
     <div class="reading-progress" aria-hidden="true"></div>
@@ -121,6 +124,33 @@
       </div>
     </section>
 
+    <section id="maps" class="map-collection scene" aria-labelledby="maps-title">
+      <div class="map-collection-inner">
+        <div class="map-collection-heading">
+          <h2 id="maps-title">下一局，去哪<span>？</span></h2>
+          <p>小镇的黄昏，核电站的蓝天。<br>换张图，再开一局。</p>
+        </div>
+        <div class="map-collection-grid">
+          <a class="map-plate map-plate-featured" href="/media/official/inferno.webp" data-map-view data-map-name="Inferno · 炼狱小镇" aria-label="查看 Inferno 炼狱小镇的高清官方画面">
+            <img src="/media/official/inferno.webp" width="1920" height="1080" alt="Inferno 小镇广场，夕阳照亮木制摊位和暖色建筑" loading="lazy" decoding="async">
+            <span class="map-plate-caption"><strong>Inferno</strong><span>炼狱小镇</span></span>
+            <span class="map-plate-action">查看大图</span>
+          </a>
+          <a class="map-plate" href="/media/official/nuke.webp" data-map-view data-map-name="Nuke · 核子危机" aria-label="查看 Nuke 核子危机的高清官方画面">
+            <img src="/media/official/nuke.webp" width="1920" height="1080" alt="Nuke 核电站外场，蓝天下的厂房、管道和集装箱" loading="lazy" decoding="async">
+            <span class="map-plate-caption"><strong>Nuke</strong><span>核子危机</span></span>
+            <span class="map-plate-action">查看大图</span>
+          </a>
+          <a class="map-plate" href="/media/official/overpass.webp" data-map-view data-map-name="Overpass · 死亡游乐园" aria-label="查看 Overpass 死亡游乐园的高清官方画面">
+            <img src="/media/official/overpass.webp" width="1920" height="1080" alt="Overpass 高架桥下的水道与怪物涂鸦洞口" loading="lazy" decoding="async">
+            <span class="map-plate-caption"><strong>Overpass</strong><span>死亡游乐园</span></span>
+            <span class="map-plate-action">查看大图</span>
+          </a>
+        </div>
+        <p class="map-collection-credit">地图画面来自 <a href="https://store.steampowered.com/app/730/CounterStrike_2/" target="_blank" rel="noopener noreferrer">Valve · Counter-Strike 2</a></p>
+      </div>
+    </section>
+
     <section id="offscreen" class="offscreen scene" aria-labelledby="offscreen-title">
       <picture class="offscreen-picture">
         <source media="(max-width: 700px)" srcset="/art/offscreen-mobile.webp">
@@ -175,6 +205,20 @@
         <div class="jump-list" id="jump-list" aria-label="跳到关键时刻"></div>
       </div>
     </div>
+  </dialog>
+
+  <dialog class="map-image-dialog" id="map-image-dialog" aria-labelledby="map-image-title">
+    <button class="orbit-button map-image-close" type="button" aria-label="关闭地图大图">×</button>
+    <figure>
+      <img id="map-image-full" width="1920" height="1080" alt="">
+      <figcaption>
+        <span id="map-image-title"></span>
+        <div class="map-image-controls" aria-label="切换地图画面">
+          <button type="button" data-map-step="-1">上一张</button>
+          <button type="button" data-map-step="1">下一张</button>
+        </div>
+      </figcaption>
+    </figure>
   </dialog>
 </body>
 </html>

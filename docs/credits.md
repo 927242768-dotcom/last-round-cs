@@ -6,12 +6,23 @@
 
 动漫人物、场景插画和装备桌是为本站制作的视觉素材。角色设定参考由站点作者提供；原始个人参考照片不随源码发布。
 
-两段实战录屏及其封面、关键帧来自作者提供的游戏素材：
+实战录屏及其封面、关键帧来自作者提供的游戏素材：
 
 | 作品 | 主要内容 | 文件 |
 | --- | --- | --- |
 | 烟后四血 | Dust II A 点，AK 四杀与最后一发 | `public/media/round-01.mp4` |
 | 小道五杀 | 从 A 小道进入包点的 AK 五杀 | `public/media/round-02.mp4` |
+| B 点接管 | Dust II B 点，从 Tec-9 换到 AK 的连续交火 | `public/media/round-03.mp4` |
+
+## 官方地图画面
+
+地图收藏中的 Inferno、Nuke、Overpass 来自 [Valve 的 Counter-Strike 2 Steam 官方商店页](https://store.steampowered.com/app/730/CounterStrike_2/)截图。原图分辨率为 1920 × 1080，以 WebP 保留清晰度并降低加载体积；网站展示与个人实战回放分开。
+
+- [Inferno 官方原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_18e9ea2715f0407ee05e206073927a648db60d73.1920x1080.jpg)
+- [Nuke 官方原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_fb8e5e2ae29ce64e2898315c66b5db08989e8f91.1920x1080.jpg)
+- [Overpass 官方原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_54b9c26b028c84d5f8a5316f31ae6203953ed84d.1920x1080.jpg)
+
+获取日期：2026-12-02。官方截图的权利属于 Valve，未将其标注为本站原创或开源素材。
 
 Counter-Strike / CS2 及相关游戏名称、商标、角色与画面的权利属于相应权利人。本站为个人作品展示，与 Valve 没有官方关联。
 
